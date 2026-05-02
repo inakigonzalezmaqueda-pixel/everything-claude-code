@@ -180,6 +180,33 @@ Get up and running in under 2 minutes:
 
 > WARNING: **Important:** Claude Code plugins cannot distribute `rules` automatically. Install them manually:
 
+#### One-liner install (recommended)
+
+```bash
+# macOS / Linux — clones to ~/.ecc and installs the full profile
+curl -fsSL https://raw.githubusercontent.com/affaan-m/everything-claude-code/main/install-remote.sh | sh
+```
+
+```powershell
+# Windows PowerShell — clones to $HOME\.ecc and installs the full profile
+iwr https://raw.githubusercontent.com/affaan-m/everything-claude-code/main/install-remote.ps1 | iex
+```
+
+Customise the install with flags or environment variables:
+
+```bash
+# Install a minimal profile
+curl -fsSL .../install-remote.sh | sh -s -- --profile minimal
+
+# Choose a custom install directory
+curl -fsSL .../install-remote.sh | sh -s -- --dir ~/tools/ecc
+
+# Environment-variable form
+ECC_PROFILE=minimal ECC_INSTALL_DIR=~/tools/ecc curl -fsSL .../install-remote.sh | sh
+```
+
+#### Manual install (clone-based)
+
 ```bash
 # Clone the repo first
 git clone https://github.com/affaan-m/everything-claude-code.git

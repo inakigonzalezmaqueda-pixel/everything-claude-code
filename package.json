@@ -96,6 +96,8 @@
     ".mcp.json",
     "install.sh",
     "install.ps1",
+    "install-remote.sh",
+    "install-remote.ps1",
     "llms.txt"
   ],
   "bin": {
